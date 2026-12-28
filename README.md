@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="docs/assets/brand/banner.svg" alt="Humming Homebrew tap banner" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/assets/brand/logo.svg" alt="Humming Homebrew tap logo" width="64" height="64">
+</p>
+
 # Homebrew tap for Humming
 
 The Homebrew cask for [Humming](https://muhib-karim.github.io/humming-keyboard/) — offline voice typing for macOS.
