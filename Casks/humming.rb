@@ -1,6 +1,6 @@
 cask "humming" do
-  version "3.9.0"
-  sha256 "f7761f524517be5f517dff3d6588f04c0979d61a7bed79eb5afcc8c80b51c57f"
+  version "3.9.1"
+  sha256 "5947df32cab94b4f5ce90752adeabffce3dd2304bb3a57a505ee3f25fc09944e"
 
   url "https://github.com/muhib-karim/humming-keyboard/releases/download/v#{version}/Humming_#{version}_universal.dmg"
   name "Humming"
